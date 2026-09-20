@@ -1,5 +1,9 @@
 # FreeOS Wiki
 
+<p>
+  <a href="https://github.com/TencentCloud/Octop"><img alt="Upstream: Octop" src="https://img.shields.io/badge/upstream-Octop-MIT-1677ff" /></a>
+  <a href="https://github.com/XYAIStudio/openXYOS"><img alt="Organization module: openXYOS" src="https://img.shields.io/badge/organization-openXYOS-Apache--2.0-0f766e" /></a>
+</p>
 FreeOS 是面向组织协作、知识沉淀和智能体编排的本地优先平台。它与 openXYOS 配合使用：FreeOS 提供商业化增强服务；openXYOS 让用户在本机把行业经验沉淀为自己的管理系统。
 
 ## 从这里开始
@@ -19,3 +23,4 @@ FreeOS 是面向组织协作、知识沉淀和智能体编排的本地优先平�
 2. 本地试验、定制与基础运行不依赖 FreeOS 付费账户。
 3. 外部模型 API Key 只用于用户配置的模型连接，不写入仓库或发布包。
 4. 导出的系统代码应能由客户独立部署、审阅和继续开发。
+
