@@ -11,11 +11,12 @@ FreeOS 是面向组织协作、知识沉淀和智能体编排的本地优先平�
 - [产品边界：FreeOS 与 openXYOS](FreeOS-and-openXYOS)
 - [本地 OpenXYOS 工作台](Local-OpenXYOS-Workspace)
 - [部署与发布说明](Deployment-and-Releases)
+- [FreeOS 0.0.6 安装与升级指南](FreeOS-0.0.6-安装与升级指南)
 - [社区参与方式](Community-Guide)
 
 ## 当前发布
 
-当前发布构建为 [v0.0.3](https://github.com/XYAIStudio/FreeOS/releases/tag/v0.0.3)。历史 `v0.0.2` 保留用于已安装用户的更新与校验，不被覆盖。
+当前稳定发布为 [v0.0.6](https://github.com/XYAIStudio/FreeOS/releases/tag/v0.0.6)，包含 Windows 托盘恢复、组织模块启动与本地模型兼容修复。
 
 ## 设计原则
 
@@ -23,4 +24,3 @@ FreeOS 是面向组织协作、知识沉淀和智能体编排的本地优先平�
 2. 本地试验、定制与基础运行不依赖 FreeOS 付费账户。
 3. 外部模型 API Key 只用于用户配置的模型连接，不写入仓库或发布包。
 4. 导出的系统代码应能由客户独立部署、审阅和继续开发。
-
