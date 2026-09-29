@@ -11,12 +11,12 @@ FreeOS 是面向组织协作、知识沉淀和智能体编排的本地优先平�
 - [产品边界：FreeOS 与 openXYOS](FreeOS-and-openXYOS)
 - [本地 OpenXYOS 工作台](Local-OpenXYOS-Workspace)
 - [部署与发布说明](Deployment-and-Releases)
-- [FreeOS 0.0.6 安装与升级指南](FreeOS-0.0.6-安装与升级指南)
+- [FreeOS 0.0.7 安装与本机模型指南](FreeOS-0.0.7-安装与本机模型指南)
 - [社区参与方式](Community-Guide)
 
 ## 当前发布
 
-当前稳定发布为 [v0.0.6](https://github.com/XYAIStudio/FreeOS/releases/tag/v0.0.6)，包含 Windows 托盘恢复、组织模块启动与本地模型兼容修复。
+当前稳定发布为 [v0.0.7](https://github.com/XYAIStudio/FreeOS/releases/tag/v0.0.7)。本版为没有 Ollama/GGUF 的普通用户增加内置 llama.cpp、一键下载、断点续传、首次测速和默认模型设置，并保留 0.0.6 的托盘恢复与组织模块修复。
 
 ## 设计原则
 
